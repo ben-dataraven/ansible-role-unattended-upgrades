@@ -11,7 +11,7 @@ Unattended-Upgrade::Allowed-Origins {
   "${distro_id}:${distro_codename}-backports";
 {% endif %}
 {% for origin in unattended_upgrades_origins_additional %}
-  "{{ origin }}"
+  "{{ origin }}";
 {% endfor %}
 };
 
